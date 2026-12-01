@@ -322,7 +322,7 @@
         "cambio_pct": 1.0054,
         "cambio_txt": "+1,01%",
         "dir": "up",
-        "cerrado": true
+        "cerrado": false
       }
     },
     {
@@ -426,47 +426,49 @@
     {
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "valor": 5.5685,
       "valor_txt": "5,57",
-      "cambio_pct": -1.4477,
-      "cambio_txt": "−1,45%",
-      "dir": "down",
+      "cambio_pct": 0.1961,
+      "cambio_txt": "+0,20%",
+      "dir": "up",
       "cerrado": false,
       "detalle": "USD/BRL"
     },
     {
       "simbolo": "ARS=X",
       "nombre": "Peso argentino (oficial)",
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "valor": 1609.5,
       "valor_txt": "1.609,50",
-      "cambio_pct": 0.516,
-      "cambio_txt": "+0,52%",
+      "cambio_pct": 3.1509,
+      "cambio_txt": "+3,15%",
       "dir": "up",
       "cerrado": false,
-      "detalle": "USD/ARS"
+      "detalle": "USD/ARS",
+      "atipico": true
     },
     {
       "simbolo": "COP=X",
       "nombre": "Peso colombiano",
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "valor": 3488.49,
       "valor_txt": "3.488,49",
-      "cambio_pct": -1.6759,
-      "cambio_txt": "−1,68%",
-      "dir": "down",
+      "cambio_pct": 3.2916,
+      "cambio_txt": "+3,29%",
+      "dir": "up",
       "cerrado": false,
-      "detalle": "USD/COP"
+      "detalle": "USD/COP",
+      "atipico": true
     },
     {
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
-      "fecha": "2026-11-30",
-      "valor": 3.474,
-      "valor_txt": "3,47",
-      "cambio_pct": 3.4281,
-      "cambio_txt": "+3,43%",
+      "fecha": "2026-12-01",
+      "valor": 3.4826,
+      "valor_txt": "3,48",
+      "cambio_pct": 3.3019,
+      "cambio_txt": "+3,30%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/PEN",
@@ -476,6 +478,6 @@
   "fecha_sesion": "2026-11-30",
   "fecha_texto": "lunes 30 de noviembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-01T00:17:33Z",
+  "actualizado": "2026-12-01T04:16:21Z",
   "fuente": "Yahoo Finance"
 }
