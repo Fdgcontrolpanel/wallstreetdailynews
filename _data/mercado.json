@@ -44,9 +44,9 @@
       "simbolo": "^DJI",
       "nombre": "Dow Jones",
       "fecha": "2026-12-01",
-      "valor": 50935.33,
-      "valor_txt": "50.935,33",
-      "cambio_pct": 0.2196,
+      "valor": 50935.3,
+      "valor_txt": "50.935,30",
+      "cambio_pct": 0.2195,
       "cambio_txt": "+0,22%",
       "dir": "up",
       "cerrado": true,
@@ -322,7 +322,7 @@
         "cambio_pct": -2.084,
         "cambio_txt": "−2,08%",
         "dir": "down",
-        "cerrado": true
+        "cerrado": false
       }
     },
     {
@@ -427,10 +427,10 @@
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
       "fecha": "2026-12-02",
-      "valor": 5.5903,
-      "valor_txt": "5,59",
-      "cambio_pct": 0.4113,
-      "cambio_txt": "+0,41%",
+      "valor": 5.5794,
+      "valor_txt": "5,58",
+      "cambio_pct": 0.2155,
+      "cambio_txt": "+0,22%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/BRL"
@@ -438,25 +438,24 @@
     {
       "simbolo": "ARS=X",
       "nombre": "Peso argentino (oficial)",
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-02",
       "valor": 1616.25,
       "valor_txt": "1.616,25",
-      "cambio_pct": 3.5835,
-      "cambio_txt": "+3,58%",
+      "cambio_pct": 0.3889,
+      "cambio_txt": "+0,39%",
       "dir": "up",
       "cerrado": false,
-      "detalle": "USD/ARS",
-      "atipico": true
+      "detalle": "USD/ARS"
     },
     {
       "simbolo": "COP=X",
       "nombre": "Peso colombiano",
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-02",
       "valor": 3437.49,
       "valor_txt": "3.437,49",
-      "cambio_pct": 1.7816,
-      "cambio_txt": "+1,78%",
-      "dir": "up",
+      "cambio_pct": -1.9476,
+      "cambio_txt": "−1,95%",
+      "dir": "down",
       "cerrado": false,
       "detalle": "USD/COP"
     },
@@ -464,10 +463,10 @@
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
       "fecha": "2026-12-02",
-      "valor": 3.4795,
-      "valor_txt": "3,48",
-      "cambio_pct": 0.1583,
-      "cambio_txt": "+0,16%",
+      "valor": 3.4881,
+      "valor_txt": "3,49",
+      "cambio_pct": 0.4059,
+      "cambio_txt": "+0,41%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/PEN"
@@ -476,6 +475,6 @@
   "fecha_sesion": "2026-12-01",
   "fecha_texto": "martes 1 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-02T01:06:04Z",
+  "actualizado": "2026-12-02T04:30:36Z",
   "fuente": "Yahoo Finance"
 }
