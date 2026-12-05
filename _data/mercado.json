@@ -420,7 +420,7 @@
       "cambio_pct": 1.0545,
       "cambio_txt": "+1,05%",
       "dir": "up",
-      "cerrado": false,
+      "cerrado": true,
       "detalle": "USD/CLP"
     },
     {
@@ -432,7 +432,7 @@
       "cambio_pct": 2.0615,
       "cambio_txt": "+2,06%",
       "dir": "up",
-      "cerrado": false,
+      "cerrado": true,
       "detalle": "USD/BRL"
     },
     {
@@ -444,7 +444,7 @@
       "cambio_pct": 0.3087,
       "cambio_txt": "+0,31%",
       "dir": "up",
-      "cerrado": false,
+      "cerrado": true,
       "detalle": "USD/ARS"
     },
     {
@@ -456,7 +456,7 @@
       "cambio_pct": 0.6885,
       "cambio_txt": "+0,69%",
       "dir": "up",
-      "cerrado": false,
+      "cerrado": true,
       "detalle": "USD/COP"
     },
     {
@@ -468,13 +468,13 @@
       "cambio_pct": 2.654,
       "cambio_txt": "+2,65%",
       "dir": "up",
-      "cerrado": false,
+      "cerrado": true,
       "detalle": "USD/PEN"
     }
   ],
   "fecha_sesion": "2026-12-04",
   "fecha_texto": "viernes 4 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-04T22:34:50Z",
+  "actualizado": "2026-12-05T00:23:23Z",
   "fuente": "Yahoo Finance"
 }
