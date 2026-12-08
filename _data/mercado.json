@@ -462,12 +462,12 @@
     {
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
-      "fecha": "2026-12-07",
-      "valor": 3.4703,
+      "fecha": "2026-12-08",
+      "valor": 3.467,
       "valor_txt": "3,47",
-      "cambio_pct": -0.1065,
-      "cambio_txt": "−0,11%",
-      "dir": "down",
+      "cambio_pct": 2.8245,
+      "cambio_txt": "+2,82%",
+      "dir": "up",
       "cerrado": false,
       "detalle": "USD/PEN"
     }
@@ -475,6 +475,6 @@
   "fecha_sesion": "2026-12-07",
   "fecha_texto": "lunes 7 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-07T22:39:55Z",
+  "actualizado": "2026-12-08T00:18:36Z",
   "fuente": "Yahoo Finance"
 }
