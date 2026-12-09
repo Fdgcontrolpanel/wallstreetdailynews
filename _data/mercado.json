@@ -414,11 +414,11 @@
     {
       "simbolo": "CLP=X",
       "nombre": "Peso chileno",
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "valor": 1028.05,
       "valor_txt": "1.028,05",
-      "cambio_pct": 2.1947,
-      "cambio_txt": "+2,19%",
+      "cambio_pct": 0.0136,
+      "cambio_txt": "+0,01%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/CLP"
@@ -426,11 +426,11 @@
     {
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
-      "fecha": "2026-12-08",
-      "valor": 5.7107,
-      "valor_txt": "5,71",
-      "cambio_pct": 0.1772,
-      "cambio_txt": "+0,18%",
+      "fecha": "2026-12-09",
+      "valor": 5.7181,
+      "valor_txt": "5,72",
+      "cambio_pct": 0.5221,
+      "cambio_txt": "+0,52%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/BRL"
@@ -450,24 +450,23 @@
     {
       "simbolo": "COP=X",
       "nombre": "Peso colombiano",
-      "fecha": "2026-12-08",
-      "valor": 3492.53,
-      "valor_txt": "3.492,53",
-      "cambio_pct": 3.9288,
-      "cambio_txt": "+3,93%",
+      "fecha": "2026-12-09",
+      "valor": 3504.86,
+      "valor_txt": "3.504,86",
+      "cambio_pct": 0.0825,
+      "cambio_txt": "+0,08%",
       "dir": "up",
       "cerrado": false,
-      "detalle": "USD/COP",
-      "atipico": true
+      "detalle": "USD/COP"
     },
     {
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
       "fecha": "2026-12-08",
-      "valor": 3.4619,
-      "valor_txt": "3,46",
-      "cambio_pct": 2.6733,
-      "cambio_txt": "+2,67%",
+      "valor": 3.4515,
+      "valor_txt": "3,45",
+      "cambio_pct": 2.3648,
+      "cambio_txt": "+2,36%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/PEN"
@@ -476,6 +475,6 @@
   "fecha_sesion": "2026-12-08",
   "fecha_texto": "martes 8 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-08T22:35:48Z",
+  "actualizado": "2026-12-09T00:25:19Z",
   "fuente": "Yahoo Finance"
 }
