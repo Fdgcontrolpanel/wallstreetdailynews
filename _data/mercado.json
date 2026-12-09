@@ -322,7 +322,7 @@
         "cambio_pct": -0.6756,
         "cambio_txt": "−0,68%",
         "dir": "down",
-        "cerrado": true
+        "cerrado": false
       }
     },
     {
@@ -427,10 +427,10 @@
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
       "fecha": "2026-12-09",
-      "valor": 5.7181,
-      "valor_txt": "5,72",
-      "cambio_pct": 0.5221,
-      "cambio_txt": "+0,52%",
+      "valor": 5.7107,
+      "valor_txt": "5,71",
+      "cambio_pct": 0.392,
+      "cambio_txt": "+0,39%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/BRL"
@@ -438,11 +438,11 @@
     {
       "simbolo": "ARS=X",
       "nombre": "Peso argentino (oficial)",
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "valor": 1620.75,
       "valor_txt": "1.620,75",
-      "cambio_pct": -0.1084,
-      "cambio_txt": "−0,11%",
+      "cambio_pct": -0.0463,
+      "cambio_txt": "−0,05%",
       "dir": "down",
       "cerrado": false,
       "detalle": "USD/ARS"
@@ -451,23 +451,23 @@
       "simbolo": "COP=X",
       "nombre": "Peso colombiano",
       "fecha": "2026-12-09",
-      "valor": 3504.86,
-      "valor_txt": "3.504,86",
-      "cambio_pct": 0.0825,
-      "cambio_txt": "+0,08%",
-      "dir": "up",
+      "valor": 3494.99,
+      "valor_txt": "3.494,99",
+      "cambio_pct": -0.1993,
+      "cambio_txt": "−0,20%",
+      "dir": "down",
       "cerrado": false,
       "detalle": "USD/COP"
     },
     {
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-09",
       "valor": 3.4515,
       "valor_txt": "3,45",
-      "cambio_pct": 2.3648,
-      "cambio_txt": "+2,36%",
-      "dir": "up",
+      "cambio_pct": -0.3896,
+      "cambio_txt": "−0,39%",
+      "dir": "down",
       "cerrado": false,
       "detalle": "USD/PEN"
     }
@@ -475,6 +475,6 @@
   "fecha_sesion": "2026-12-08",
   "fecha_texto": "martes 8 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-09T00:25:19Z",
+  "actualizado": "2026-12-09T03:31:26Z",
   "fuente": "Yahoo Finance"
 }
