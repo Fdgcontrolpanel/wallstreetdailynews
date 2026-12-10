@@ -426,11 +426,11 @@
     {
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "valor": 5.6774,
       "valor_txt": "5,68",
-      "cambio_pct": -0.1934,
-      "cambio_txt": "−0,19%",
+      "cambio_pct": -0.5831,
+      "cambio_txt": "−0,58%",
       "dir": "down",
       "cerrado": false,
       "detalle": "USD/BRL"
@@ -438,11 +438,11 @@
     {
       "simbolo": "ARS=X",
       "nombre": "Peso argentino (oficial)",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "valor": 1624.0,
       "valor_txt": "1.624,00",
-      "cambio_pct": 0.1541,
-      "cambio_txt": "+0,15%",
+      "cambio_pct": 0.1674,
+      "cambio_txt": "+0,17%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/ARS"
@@ -450,11 +450,11 @@
     {
       "simbolo": "COP=X",
       "nombre": "Peso colombiano",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "valor": 3487.88,
       "valor_txt": "3.487,88",
-      "cambio_pct": -0.4023,
-      "cambio_txt": "−0,40%",
+      "cambio_pct": -0.1897,
+      "cambio_txt": "−0,19%",
       "dir": "down",
       "cerrado": false,
       "detalle": "USD/COP"
@@ -462,7 +462,7 @@
     {
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-10",
       "valor": 3.4529,
       "valor_txt": "3,45",
       "cambio_pct": -0.3492,
@@ -475,6 +475,6 @@
   "fecha_sesion": "2026-12-09",
   "fecha_texto": "miércoles 9 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-09T22:46:20Z",
+  "actualizado": "2026-12-10T00:33:04Z",
   "fuente": "Yahoo Finance"
 }
