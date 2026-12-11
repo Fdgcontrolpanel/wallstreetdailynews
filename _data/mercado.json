@@ -322,7 +322,7 @@
         "cambio_pct": -1.5142,
         "cambio_txt": "−1,51%",
         "dir": "down",
-        "cerrado": true
+        "cerrado": false
       }
     },
     {
@@ -476,6 +476,6 @@
   "fecha_sesion": "2026-12-10",
   "fecha_texto": "jueves 10 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-11T00:33:12Z",
+  "actualizado": "2026-12-11T03:53:43Z",
   "fuente": "Yahoo Finance"
 }
