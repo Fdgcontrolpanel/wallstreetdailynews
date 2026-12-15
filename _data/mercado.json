@@ -322,7 +322,7 @@
         "cambio_pct": -0.9829,
         "cambio_txt": "−0,98%",
         "dir": "down",
-        "cerrado": true
+        "cerrado": false
       }
     },
     {
@@ -426,23 +426,23 @@
     {
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
-      "fecha": "2026-12-14",
+      "fecha": "2026-12-15",
       "valor": 5.7705,
       "valor_txt": "5,77",
-      "cambio_pct": -0.0866,
-      "cambio_txt": "−0,09%",
-      "dir": "down",
+      "cambio_pct": 0.4631,
+      "cambio_txt": "+0,46%",
+      "dir": "up",
       "cerrado": false,
       "detalle": "USD/BRL"
     },
     {
       "simbolo": "ARS=X",
       "nombre": "Peso argentino (oficial)",
-      "fecha": "2026-12-14",
+      "fecha": "2026-12-15",
       "valor": 1628.0,
       "valor_txt": "1.628,00",
-      "cambio_pct": 0.0266,
-      "cambio_txt": "+0,03%",
+      "cambio_pct": 2.6001,
+      "cambio_txt": "+2,60%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/ARS"
@@ -450,31 +450,32 @@
     {
       "simbolo": "COP=X",
       "nombre": "Peso colombiano",
-      "fecha": "2026-12-14",
+      "fecha": "2026-12-15",
       "valor": 3513.49,
       "valor_txt": "3.513,49",
-      "cambio_pct": -0.7118,
-      "cambio_txt": "−0,71%",
-      "dir": "down",
+      "cambio_pct": 2.7331,
+      "cambio_txt": "+2,73%",
+      "dir": "up",
       "cerrado": false,
       "detalle": "USD/COP"
     },
     {
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
-      "fecha": "2026-12-14",
-      "valor": 3.4739,
+      "fecha": "2026-12-15",
+      "valor": 3.474,
       "valor_txt": "3,47",
-      "cambio_pct": 0.3003,
-      "cambio_txt": "+0,30%",
+      "cambio_pct": 3.0083,
+      "cambio_txt": "+3,01%",
       "dir": "up",
       "cerrado": false,
-      "detalle": "USD/PEN"
+      "detalle": "USD/PEN",
+      "atipico": true
     }
   ],
   "fecha_sesion": "2026-12-14",
   "fecha_texto": "lunes 14 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-15T00:39:11Z",
+  "actualizado": "2026-12-15T03:51:59Z",
   "fuente": "Yahoo Finance"
 }
