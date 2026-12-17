@@ -438,11 +438,11 @@
     {
       "simbolo": "ARS=X",
       "nombre": "Peso argentino (oficial)",
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "valor": 1618.5,
       "valor_txt": "1.618,50",
-      "cambio_pct": -0.6133,
-      "cambio_txt": "−0,61%",
+      "cambio_pct": -0.4593,
+      "cambio_txt": "−0,46%",
       "dir": "down",
       "cerrado": false,
       "detalle": "USD/ARS"
@@ -450,11 +450,11 @@
     {
       "simbolo": "COP=X",
       "nombre": "Peso colombiano",
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "valor": 3471.82,
       "valor_txt": "3.471,82",
-      "cambio_pct": -1.2759,
-      "cambio_txt": "−1,28%",
+      "cambio_pct": -1.011,
+      "cambio_txt": "−1,01%",
       "dir": "down",
       "cerrado": false,
       "detalle": "USD/COP"
@@ -462,19 +462,20 @@
     {
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-17",
       "valor": 3.4686,
       "valor_txt": "3,47",
-      "cambio_pct": -0.1554,
-      "cambio_txt": "−0,16%",
-      "dir": "down",
+      "cambio_pct": 3.2179,
+      "cambio_txt": "+3,22%",
+      "dir": "up",
       "cerrado": false,
-      "detalle": "USD/PEN"
+      "detalle": "USD/PEN",
+      "atipico": true
     }
   ],
   "fecha_sesion": "2026-12-16",
   "fecha_texto": "miércoles 16 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-16T23:57:20Z",
+  "actualizado": "2026-12-17T02:55:34Z",
   "fuente": "Yahoo Finance"
 }
