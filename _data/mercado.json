@@ -427,10 +427,10 @@
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
       "fecha": "2026-12-17",
-      "valor": 5.6698,
+      "valor": 5.6664,
       "valor_txt": "5,67",
-      "cambio_pct": -1.9269,
-      "cambio_txt": "−1,93%",
+      "cambio_pct": -1.9857,
+      "cambio_txt": "−1,99%",
       "dir": "down",
       "cerrado": false,
       "detalle": "USD/BRL"
@@ -476,6 +476,6 @@
   "fecha_sesion": "2026-12-17",
   "fecha_texto": "jueves 17 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-17T22:12:52Z",
+  "actualizado": "2026-12-17T23:55:16Z",
   "fuente": "Yahoo Finance"
 }
