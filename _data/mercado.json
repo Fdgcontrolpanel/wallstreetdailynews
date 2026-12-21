@@ -427,9 +427,9 @@
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
       "fecha": "2026-12-21",
-      "valor": 5.6416,
+      "valor": 5.6419,
       "valor_txt": "5,64",
-      "cambio_pct": -0.392,
+      "cambio_pct": -0.3867,
       "cambio_txt": "−0,39%",
       "dir": "down",
       "cerrado": false,
@@ -463,11 +463,11 @@
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
       "fecha": "2026-12-21",
-      "valor": 3.4746,
+      "valor": 3.4692,
       "valor_txt": "3,47",
-      "cambio_pct": 0.1326,
-      "cambio_txt": "+0,13%",
-      "dir": "up",
+      "cambio_pct": -0.0231,
+      "cambio_txt": "−0,02%",
+      "dir": "down",
       "cerrado": false,
       "detalle": "USD/PEN"
     }
@@ -475,6 +475,6 @@
   "fecha_sesion": "2026-12-21",
   "fecha_texto": "lunes 21 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-21T22:17:36Z",
+  "actualizado": "2026-12-21T23:58:26Z",
   "fuente": "Yahoo Finance"
 }
