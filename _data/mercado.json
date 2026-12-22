@@ -322,7 +322,7 @@
         "cambio_pct": 1.41,
         "cambio_txt": "+1,41%",
         "dir": "up",
-        "cerrado": true
+        "cerrado": false
       }
     },
     {
@@ -450,24 +450,24 @@
     {
       "simbolo": "COP=X",
       "nombre": "Peso colombiano",
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "valor": 3433.19,
       "valor_txt": "3.433,19",
-      "cambio_pct": -0.635,
-      "cambio_txt": "−0,63%",
-      "dir": "down",
+      "cambio_pct": 2.506,
+      "cambio_txt": "+2,51%",
+      "dir": "up",
       "cerrado": false,
       "detalle": "USD/COP"
     },
     {
       "simbolo": "PEN=X",
       "nombre": "Sol peruano",
-      "fecha": "2026-12-21",
-      "valor": 3.4692,
+      "fecha": "2026-12-22",
+      "valor": 3.473,
       "valor_txt": "3,47",
-      "cambio_pct": -0.0231,
-      "cambio_txt": "−0,02%",
-      "dir": "down",
+      "cambio_pct": 2.9832,
+      "cambio_txt": "+2,98%",
+      "dir": "up",
       "cerrado": false,
       "detalle": "USD/PEN"
     }
@@ -475,6 +475,6 @@
   "fecha_sesion": "2026-12-21",
   "fecha_texto": "lunes 21 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-21T23:58:26Z",
+  "actualizado": "2026-12-22T03:00:01Z",
   "fuente": "Yahoo Finance"
 }
