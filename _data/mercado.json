@@ -3,18 +3,18 @@
     {
       "simbolo": "^GSPC",
       "nombre": "S&P 500",
-      "fecha": "2026-12-22",
-      "valor": 7318.07,
-      "valor_txt": "7.318,07",
-      "cambio_pct": -0.423,
-      "cambio_txt": "−0,42%",
-      "dir": "down",
-      "cerrado": true,
+      "fecha": "2026-12-21",
+      "valor": 7349.16,
+      "valor_txt": "7.349,16",
+      "cambio_pct": 0.6551,
+      "cambio_txt": "+0,66%",
+      "dir": "up",
+      "cerrado": false,
       "sparkline": {
-        "linea": "0.0,11.2 6.0,13.2 12.0,14.2 18.0,7.9 24.0,5.3 30.0,2.1 36.0,2.3 42.0,2.0 48.0,7.9 54.0,12.0 60.0,10.1 66.0,10.1 72.0,21.6 78.0,20.6 84.0,25.0 90.0,30.0 96.0,25.6 102.0,13.4 108.0,7.7 114.0,5.1 120.0,6.8",
-        "area": "0,32 0.0,11.2 6.0,13.2 12.0,14.2 18.0,7.9 24.0,5.3 30.0,2.1 36.0,2.3 42.0,2.0 48.0,7.9 54.0,12.0 60.0,10.1 66.0,10.1 72.0,21.6 78.0,20.6 84.0,25.0 90.0,30.0 96.0,25.6 102.0,13.4 108.0,7.7 114.0,5.1 120.0,6.8 120,32",
+        "linea": "0.0,11.2 6.3,13.2 12.6,14.2 18.9,7.9 25.3,5.3 31.6,2.1 37.9,2.3 44.2,2.0 50.5,7.9 56.8,12.0 63.2,10.1 69.5,10.1 75.8,21.6 82.1,20.6 88.4,25.0 94.7,30.0 101.1,25.6 107.4,13.4 113.7,7.7 120.0,5.1",
+        "area": "0,32 0.0,11.2 6.3,13.2 12.6,14.2 18.9,7.9 25.3,5.3 31.6,2.1 37.9,2.3 44.2,2.0 50.5,7.9 56.8,12.0 63.2,10.1 69.5,10.1 75.8,21.6 82.1,20.6 88.4,25.0 94.7,30.0 101.1,25.6 107.4,13.4 113.7,7.7 120.0,5.1 120,32",
         "x": "120.0",
-        "y": "6.8",
+        "y": "5.1",
         "min_txt": "6.893,46",
         "max_txt": "7.405,98"
       },
@@ -29,7 +29,7 @@
       "cambio_pct": -1.0844,
       "cambio_txt": "−1,08%",
       "dir": "down",
-      "cerrado": true,
+      "cerrado": false,
       "sparkline": {
         "linea": "0.0,15.6 6.0,20.8 12.0,23.0 18.0,15.0 24.0,9.9 30.0,5.2 36.0,6.8 42.0,5.6 48.0,14.2 54.0,19.5 60.0,16.5 66.0,16.0 72.0,26.7 78.0,22.9 84.0,27.0 90.0,30.0 96.0,25.0 102.0,10.7 108.0,3.9 114.0,2.0 120.0,6.0",
         "area": "0,32 0.0,15.6 6.0,20.8 12.0,23.0 18.0,15.0 24.0,9.9 30.0,5.2 36.0,6.8 42.0,5.6 48.0,14.2 54.0,19.5 60.0,16.5 66.0,16.0 72.0,26.7 78.0,22.9 84.0,27.0 90.0,30.0 96.0,25.0 102.0,10.7 108.0,3.9 114.0,2.0 120.0,6.0 120,32",
@@ -43,18 +43,18 @@
     {
       "simbolo": "^DJI",
       "nombre": "Dow Jones",
-      "fecha": "2026-12-22",
-      "valor": 49781.23,
-      "valor_txt": "49.781,23",
-      "cambio_pct": -0.0373,
-      "cambio_txt": "−0,04%",
-      "dir": "down",
-      "cerrado": true,
+      "fecha": "2026-12-21",
+      "valor": 49799.8,
+      "valor_txt": "49.799,80",
+      "cambio_pct": 0.4542,
+      "cambio_txt": "+0,45%",
+      "dir": "up",
+      "cerrado": false,
       "sparkline": {
-        "linea": "0.0,15.1 6.0,11.8 12.0,10.5 18.0,5.8 24.0,5.4 30.0,4.5 36.0,2.0 42.0,2.8 48.0,5.9 54.0,8.6 60.0,6.1 66.0,6.1 72.0,18.7 78.0,19.9 84.0,23.8 90.0,30.0 96.0,28.4 102.0,20.0 108.0,15.3 114.0,13.5 120.0,13.7",
-        "area": "0,32 0.0,15.1 6.0,11.8 12.0,10.5 18.0,5.8 24.0,5.4 30.0,4.5 36.0,2.0 42.0,2.8 48.0,5.9 54.0,8.6 60.0,6.1 66.0,6.1 72.0,18.7 78.0,19.9 84.0,23.8 90.0,30.0 96.0,28.4 102.0,20.0 108.0,15.3 114.0,13.5 120.0,13.7 120,32",
+        "linea": "0.0,15.1 6.3,11.8 12.6,10.5 18.9,5.8 25.3,5.4 31.6,4.5 37.9,2.0 44.2,2.8 50.5,5.9 56.8,8.6 63.2,6.1 69.5,6.1 75.8,18.7 82.1,19.9 88.4,23.8 94.7,30.0 101.1,28.4 107.4,20.0 113.7,15.3 120.0,13.5",
+        "area": "0,32 0.0,15.1 6.3,11.8 12.6,10.5 18.9,5.8 25.3,5.4 31.6,4.5 37.9,2.0 44.2,2.8 50.5,5.9 56.8,8.6 63.2,6.1 69.5,6.1 75.8,18.7 82.1,19.9 88.4,23.8 94.7,30.0 101.1,28.4 107.4,20.0 113.7,15.3 120.0,13.5 120,32",
         "x": "120.0",
-        "y": "13.7",
+        "y": "13.5",
         "min_txt": "47.713,51",
         "max_txt": "51.257,32"
       },
@@ -76,7 +76,7 @@
           "cambio_pct": -0.1374,
           "cambio_txt": "−0,14%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "MSFT",
@@ -87,7 +87,7 @@
           "cambio_pct": 0.0327,
           "cambio_txt": "+0,03%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "GOOGL",
@@ -98,7 +98,7 @@
           "cambio_pct": -0.0827,
           "cambio_txt": "−0,08%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "AMZN",
@@ -109,7 +109,7 @@
           "cambio_pct": 1.1906,
           "cambio_txt": "+1,19%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "NVDA",
@@ -120,7 +120,7 @@
           "cambio_pct": -4.6027,
           "cambio_txt": "−4,60%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "META",
@@ -131,7 +131,7 @@
           "cambio_pct": 1.3218,
           "cambio_txt": "+1,32%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "TSLA",
@@ -142,7 +142,7 @@
           "cambio_pct": 0.1583,
           "cambio_txt": "+0,16%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         }
       ]
     },
@@ -160,7 +160,7 @@
           "cambio_pct": -0.6493,
           "cambio_txt": "−0,65%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "BCH",
@@ -171,7 +171,7 @@
           "cambio_pct": -0.9587,
           "cambio_txt": "−0,96%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "BSAC",
@@ -182,7 +182,7 @@
           "cambio_pct": -0.8963,
           "cambio_txt": "−0,90%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "LTM",
@@ -193,7 +193,7 @@
           "cambio_pct": -1.7225,
           "cambio_txt": "−1,72%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "ENIC",
@@ -204,7 +204,7 @@
           "cambio_pct": -0.2364,
           "cambio_txt": "−0,24%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "CCU",
@@ -215,7 +215,7 @@
           "cambio_pct": -1.9895,
           "cambio_txt": "−1,99%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "AKO-B",
@@ -226,7 +226,7 @@
           "cambio_pct": -3.7782,
           "cambio_txt": "−3,78%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         }
       ],
       "referencia": {
@@ -238,7 +238,7 @@
         "cambio_pct": -1.5562,
         "cambio_txt": "−1,56%",
         "dir": "down",
-        "cerrado": true
+        "cerrado": false
       }
     },
     {
@@ -255,7 +255,7 @@
           "cambio_pct": 1.036,
           "cambio_txt": "+1,04%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "VALE",
@@ -266,7 +266,7 @@
           "cambio_pct": -1.2232,
           "cambio_txt": "−1,22%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "ITUB",
@@ -277,7 +277,7 @@
           "cambio_pct": -0.5805,
           "cambio_txt": "−0,58%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "NU",
@@ -288,7 +288,7 @@
           "cambio_pct": 1.9425,
           "cambio_txt": "+1,94%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "BBD",
@@ -299,7 +299,7 @@
           "cambio_pct": -1.1952,
           "cambio_txt": "−1,20%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "ABEV",
@@ -310,7 +310,7 @@
           "cambio_pct": -0.7634,
           "cambio_txt": "−0,76%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         }
       ],
       "referencia": {
@@ -339,7 +339,7 @@
           "cambio_pct": 1.3535,
           "cambio_txt": "+1,35%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "YPF",
@@ -350,7 +350,7 @@
           "cambio_pct": 3.8926,
           "cambio_txt": "+3,89%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "GGAL",
@@ -361,7 +361,7 @@
           "cambio_pct": 0.8685,
           "cambio_txt": "+0,87%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "BMA",
@@ -372,7 +372,7 @@
           "cambio_pct": -0.3605,
           "cambio_txt": "−0,36%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "PAM",
@@ -383,7 +383,7 @@
           "cambio_pct": 1.0806,
           "cambio_txt": "+1,08%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "TGS",
@@ -394,7 +394,7 @@
           "cambio_pct": 2.9276,
           "cambio_txt": "+2,93%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         }
       ],
       "referencia": {
@@ -406,7 +406,7 @@
         "cambio_pct": 1.0239,
         "cambio_txt": "+1,02%",
         "dir": "up",
-        "cerrado": true
+        "cerrado": false
       }
     }
   ],
@@ -473,9 +473,9 @@
       "atipico": true
     }
   ],
-  "fecha_sesion": "2026-12-22",
-  "fecha_texto": "martes 22 de diciembre de 2026",
-  "estado": "Cierre",
-  "actualizado": "2026-12-23T03:29:32Z",
+  "fecha_sesion": "2026-12-21",
+  "fecha_texto": "lunes 21 de diciembre de 2026",
+  "estado": "En curso",
+  "actualizado": "2026-12-23T08:48:24Z",
   "fuente": "Yahoo Finance"
 }
