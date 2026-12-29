@@ -9,7 +9,7 @@
       "cambio_pct": -0.161,
       "cambio_txt": "−0,16%",
       "dir": "down",
-      "cerrado": true,
+      "cerrado": false,
       "sparkline": {
         "linea": "0.0,6.5 6.3,3.4 12.6,3.5 18.9,3.3 25.3,9.0 31.6,12.9 37.9,11.1 44.2,11.0 50.5,22.0 56.8,21.0 63.2,25.3 69.5,30.0 75.8,25.8 82.1,14.2 88.4,8.8 94.7,6.3 101.1,7.9 107.4,4.7 113.7,2.0 120.0,2.6",
         "area": "0,32 0.0,6.5 6.3,3.4 12.6,3.5 18.9,3.3 25.3,9.0 31.6,12.9 37.9,11.1 44.2,11.0 50.5,22.0 56.8,21.0 63.2,25.3 69.5,30.0 75.8,25.8 82.1,14.2 88.4,8.8 94.7,6.3 101.1,7.9 107.4,4.7 113.7,2.0 120.0,2.6 120,32",
@@ -29,7 +29,7 @@
       "cambio_pct": -0.3832,
       "cambio_txt": "−0,38%",
       "dir": "down",
-      "cerrado": true,
+      "cerrado": false,
       "sparkline": {
         "linea": "0.0,11.5 6.3,7.2 12.6,8.7 18.9,7.6 25.3,15.5 31.6,20.3 37.9,17.6 44.2,17.1 50.5,26.9 56.8,23.5 63.2,27.3 69.5,30.0 75.8,25.4 82.1,12.3 88.4,6.0 94.7,4.3 101.1,7.9 107.4,4.1 113.7,2.0 120.0,3.3",
         "area": "0,32 0.0,11.5 6.3,7.2 12.6,8.7 18.9,7.6 25.3,15.5 31.6,20.3 37.9,17.6 44.2,17.1 50.5,26.9 56.8,23.5 63.2,27.3 69.5,30.0 75.8,25.4 82.1,12.3 88.4,6.0 94.7,4.3 101.1,7.9 107.4,4.1 113.7,2.0 120.0,3.3 120,32",
@@ -49,7 +49,7 @@
       "cambio_pct": -0.1132,
       "cambio_txt": "−0,11%",
       "dir": "down",
-      "cerrado": true,
+      "cerrado": false,
       "sparkline": {
         "linea": "0.0,5.4 6.3,4.5 12.6,2.0 18.9,2.8 25.3,5.9 31.6,8.6 37.9,6.1 44.2,6.1 50.5,18.7 56.8,19.9 63.2,23.8 69.5,30.0 75.8,28.4 82.1,20.0 88.4,15.3 94.7,13.5 101.1,13.7 107.4,11.1 113.7,7.7 120.0,8.1",
         "area": "0,32 0.0,5.4 6.3,4.5 12.6,2.0 18.9,2.8 25.3,5.9 31.6,8.6 37.9,6.1 44.2,6.1 50.5,18.7 56.8,19.9 63.2,23.8 69.5,30.0 75.8,28.4 82.1,20.0 88.4,15.3 94.7,13.5 101.1,13.7 107.4,11.1 113.7,7.7 120.0,8.1 120,32",
@@ -76,7 +76,7 @@
           "cambio_pct": -0.5526,
           "cambio_txt": "−0,55%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "MSFT",
@@ -87,7 +87,7 @@
           "cambio_pct": -0.6215,
           "cambio_txt": "−0,62%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "GOOGL",
@@ -98,7 +98,7 @@
           "cambio_pct": -0.9389,
           "cambio_txt": "−0,94%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "AMZN",
@@ -109,7 +109,7 @@
           "cambio_pct": -0.062,
           "cambio_txt": "−0,06%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "NVDA",
@@ -120,7 +120,7 @@
           "cambio_pct": 0.0141,
           "cambio_txt": "+0,01%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "META",
@@ -131,7 +131,7 @@
           "cambio_pct": -1.0558,
           "cambio_txt": "−1,06%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "TSLA",
@@ -142,7 +142,7 @@
           "cambio_pct": -1.9542,
           "cambio_txt": "−1,95%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         }
       ]
     },
@@ -160,7 +160,7 @@
           "cambio_pct": -0.9611,
           "cambio_txt": "−0,96%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "BCH",
@@ -171,7 +171,7 @@
           "cambio_pct": -0.2674,
           "cambio_txt": "−0,27%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "BSAC",
@@ -182,7 +182,7 @@
           "cambio_pct": -0.3857,
           "cambio_txt": "−0,39%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "LTM",
@@ -193,7 +193,7 @@
           "cambio_pct": -1.5242,
           "cambio_txt": "−1,52%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "ENIC",
@@ -204,7 +204,7 @@
           "cambio_pct": -0.7143,
           "cambio_txt": "−0,71%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "CCU",
@@ -215,7 +215,7 @@
           "cambio_pct": -1.1616,
           "cambio_txt": "−1,16%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "AKO-B",
@@ -226,7 +226,7 @@
           "cambio_pct": 1.3919,
           "cambio_txt": "+1,39%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         }
       ],
       "referencia": {
@@ -238,7 +238,7 @@
         "cambio_pct": -0.4636,
         "cambio_txt": "−0,46%",
         "dir": "down",
-        "cerrado": true
+        "cerrado": false
       }
     },
     {
@@ -255,7 +255,7 @@
           "cambio_pct": 0.9768,
           "cambio_txt": "+0,98%",
           "dir": "up",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "VALE",
@@ -266,7 +266,7 @@
           "cambio_pct": -0.103,
           "cambio_txt": "−0,10%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "ITUB",
@@ -277,7 +277,7 @@
           "cambio_pct": -0.8608,
           "cambio_txt": "−0,86%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "NU",
@@ -288,7 +288,7 @@
           "cambio_pct": -1.3423,
           "cambio_txt": "−1,34%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "BBD",
@@ -299,7 +299,7 @@
           "cambio_pct": -0.3968,
           "cambio_txt": "−0,40%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "ABEV",
@@ -310,7 +310,7 @@
           "cambio_pct": -0.3846,
           "cambio_txt": "−0,38%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         }
       ],
       "referencia": {
@@ -339,7 +339,7 @@
           "cambio_pct": -0.9289,
           "cambio_txt": "−0,93%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "YPF",
@@ -350,7 +350,7 @@
           "cambio_pct": -0.0794,
           "cambio_txt": "−0,08%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "GGAL",
@@ -361,7 +361,7 @@
           "cambio_pct": -0.219,
           "cambio_txt": "−0,22%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "BMA",
@@ -372,7 +372,7 @@
           "cambio_pct": -0.4359,
           "cambio_txt": "−0,44%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "PAM",
@@ -383,7 +383,7 @@
           "cambio_pct": -2.0951,
           "cambio_txt": "−2,10%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         },
         {
           "simbolo": "TGS",
@@ -394,7 +394,7 @@
           "cambio_pct": -1.2397,
           "cambio_txt": "−1,24%",
           "dir": "down",
-          "cerrado": true
+          "cerrado": false
         }
       ],
       "referencia": {
@@ -406,7 +406,7 @@
         "cambio_pct": -0.8932,
         "cambio_txt": "−0,89%",
         "dir": "down",
-        "cerrado": true
+        "cerrado": false
       }
     }
   ],
@@ -427,10 +427,10 @@
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
       "fecha": "2026-12-29",
-      "valor": 5.678,
-      "valor_txt": "5,68",
-      "cambio_pct": 0.5472,
-      "cambio_txt": "+0,55%",
+      "valor": 5.6626,
+      "valor_txt": "5,66",
+      "cambio_pct": 0.2745,
+      "cambio_txt": "+0,27%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/BRL"
@@ -474,7 +474,7 @@
   ],
   "fecha_sesion": "2026-12-28",
   "fecha_texto": "lunes 28 de diciembre de 2026",
-  "estado": "Cierre",
-  "actualizado": "2026-12-29T03:59:15Z",
+  "estado": "En curso",
+  "actualizado": "2026-12-29T09:37:41Z",
   "fuente": "Yahoo Finance"
 }
