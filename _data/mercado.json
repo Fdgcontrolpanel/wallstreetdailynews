@@ -426,11 +426,11 @@
     {
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
-      "fecha": "2026-12-30",
-      "valor": 5.7054,
-      "valor_txt": "5,71",
-      "cambio_pct": 0.4985,
-      "cambio_txt": "+0,50%",
+      "fecha": "2026-12-31",
+      "valor": 5.7164,
+      "valor_txt": "5,72",
+      "cambio_pct": 0.7633,
+      "cambio_txt": "+0,76%",
       "dir": "up",
       "cerrado": false,
       "detalle": "USD/BRL"
@@ -438,11 +438,11 @@
     {
       "simbolo": "ARS=X",
       "nombre": "Peso argentino (oficial)",
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-31",
       "valor": 1628.0,
       "valor_txt": "1.628,00",
-      "cambio_pct": -0.0435,
-      "cambio_txt": "−0,04%",
+      "cambio_pct": -0.0914,
+      "cambio_txt": "−0,09%",
       "dir": "down",
       "cerrado": false,
       "detalle": "USD/ARS"
@@ -476,6 +476,6 @@
   "fecha_sesion": "2026-12-30",
   "fecha_texto": "miércoles 30 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2026-12-31T01:56:00Z",
+  "actualizado": "2026-12-31T03:47:12Z",
   "fuente": "Yahoo Finance"
 }
