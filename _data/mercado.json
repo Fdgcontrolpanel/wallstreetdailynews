@@ -414,25 +414,25 @@
     {
       "simbolo": "CLP=X",
       "nombre": "Peso chileno",
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "valor": 1022.55,
       "valor_txt": "1.022,55",
-      "cambio_pct": -0.2663,
-      "cambio_txt": "−0,27%",
-      "dir": "down",
-      "cerrado": false,
+      "cambio_pct": 0.0215,
+      "cambio_txt": "+0,02%",
+      "dir": "up",
+      "cerrado": true,
       "detalle": "USD/CLP"
     },
     {
       "simbolo": "BRL=X",
       "nombre": "Real brasileño",
-      "fecha": "2026-12-31",
-      "valor": 5.7164,
-      "valor_txt": "5,72",
-      "cambio_pct": 0.7633,
-      "cambio_txt": "+0,76%",
-      "dir": "up",
-      "cerrado": false,
+      "fecha": "2027-01-01",
+      "valor": 5.7054,
+      "valor_txt": "5,71",
+      "cambio_pct": -0.1959,
+      "cambio_txt": "−0,20%",
+      "dir": "down",
+      "cerrado": true,
       "detalle": "USD/BRL"
     },
     {
@@ -444,7 +444,7 @@
       "cambio_pct": -0.0914,
       "cambio_txt": "−0,09%",
       "dir": "down",
-      "cerrado": false,
+      "cerrado": true,
       "detalle": "USD/ARS"
     },
     {
@@ -456,7 +456,7 @@
       "cambio_pct": 1.4324,
       "cambio_txt": "+1,43%",
       "dir": "up",
-      "cerrado": false,
+      "cerrado": true,
       "detalle": "USD/COP"
     },
     {
@@ -468,7 +468,7 @@
       "cambio_pct": 3.3626,
       "cambio_txt": "+3,36%",
       "dir": "up",
-      "cerrado": false,
+      "cerrado": true,
       "detalle": "USD/PEN",
       "atipico": true
     }
@@ -476,6 +476,6 @@
   "fecha_sesion": "2026-12-31",
   "fecha_texto": "jueves 31 de diciembre de 2026",
   "estado": "Cierre",
-  "actualizado": "2027-01-01T02:07:22Z",
+  "actualizado": "2027-01-02T02:12:47Z",
   "fuente": "Yahoo Finance"
 }
